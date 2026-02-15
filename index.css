@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom simple theme */
+:root{
+  --agro-green: #1f7a4c;
+  --agro-light: #f3fbf6;
+}
+
+body{
+  background-color: var(--agro-light);
+}
+
+/* 🌾 AgroPredict background image */
+.app-bg {
+  
+  background-image: url("./crop-bg.jpeg"); 
+  background-size: cover;
+  background-position: center;
+}
+
+/* 🎬 Fade-in background animation */
+.fade-bg {
+  opacity: 0;
+  animation: fadeInBg 1.8s ease-in-out forwards;
+}
+
+@keyframes fadeInBg {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 🧩 Cards readable over background */
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+}
